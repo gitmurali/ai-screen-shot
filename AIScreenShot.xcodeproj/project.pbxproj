@@ -1,0 +1,381 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		000000000000000000001065 /* AIScreenShotApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000001064 /* AIScreenShotApp.swift */; };
+		000000000000000000001067 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000001066 /* AppDelegate.swift */; };
+		000000000000000000001069 /* SettingsStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000001068 /* SettingsStore.swift */; };
+		00000000000000000000106B /* StatusBarController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000106A /* StatusBarController.swift */; };
+		00000000000000000000106D /* CaptureManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000106C /* CaptureManager.swift */; };
+		00000000000000000000106F /* CaptureHistoryStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000106E /* CaptureHistoryStore.swift */; };
+		000000000000000000001071 /* AreaSelectorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000001070 /* AreaSelectorView.swift */; };
+		000000000000000000001073 /* WindowSelectorController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000001072 /* WindowSelectorController.swift */; };
+		000000000000000000001075 /* ScrollingCaptureManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000001074 /* ScrollingCaptureManager.swift */; };
+		000000000000000000001077 /* ScreenRecorder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000001076 /* ScreenRecorder.swift */; };
+		000000000000000000001079 /* OCRManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000001078 /* OCRManager.swift */; };
+		00000000000000000000107B /* AnnotationWindowController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000107A /* AnnotationWindowController.swift */; };
+		00000000000000000000107D /* AnnotationCanvasView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000107C /* AnnotationCanvasView.swift */; };
+		00000000000000000000107F /* CaptureHistoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000107E /* CaptureHistoryView.swift */; };
+		000000000000000000001081 /* PreviewWindowController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000001080 /* PreviewWindowController.swift */; };
+		000000000000000000001083 /* PinWindowController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000001082 /* PinWindowController.swift */; };
+		000000000000000000001085 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000001084 /* SettingsView.swift */; };
+		000000000000000000001087 /* DesktopIconsManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000001086 /* DesktopIconsManager.swift */; };
+		000000000000000000001089 /* HotKeyManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000001088 /* HotKeyManager.swift */; };
+		00000000000000000000108B /* Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000108A /* Extensions.swift */; };
+		000000000000000000001012 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 000000000000000000001011 /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		000000000000000000001064 /* AIScreenShotApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AIScreenShotApp.swift; sourceTree = "<group>"; };
+		000000000000000000001066 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		000000000000000000001068 /* SettingsStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsStore.swift; sourceTree = "<group>"; };
+		00000000000000000000106A /* StatusBarController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatusBarController.swift; sourceTree = "<group>"; };
+		00000000000000000000106C /* CaptureManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CaptureManager.swift; sourceTree = "<group>"; };
+		00000000000000000000106E /* CaptureHistoryStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CaptureHistoryStore.swift; sourceTree = "<group>"; };
+		000000000000000000001070 /* AreaSelectorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AreaSelectorView.swift; sourceTree = "<group>"; };
+		000000000000000000001072 /* WindowSelectorController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WindowSelectorController.swift; sourceTree = "<group>"; };
+		000000000000000000001074 /* ScrollingCaptureManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScrollingCaptureManager.swift; sourceTree = "<group>"; };
+		000000000000000000001076 /* ScreenRecorder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScreenRecorder.swift; sourceTree = "<group>"; };
+		000000000000000000001078 /* OCRManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OCRManager.swift; sourceTree = "<group>"; };
+		00000000000000000000107A /* AnnotationWindowController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnnotationWindowController.swift; sourceTree = "<group>"; };
+		00000000000000000000107C /* AnnotationCanvasView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnnotationCanvasView.swift; sourceTree = "<group>"; };
+		00000000000000000000107E /* CaptureHistoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CaptureHistoryView.swift; sourceTree = "<group>"; };
+		000000000000000000001080 /* PreviewWindowController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PreviewWindowController.swift; sourceTree = "<group>"; };
+		000000000000000000001082 /* PinWindowController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PinWindowController.swift; sourceTree = "<group>"; };
+		000000000000000000001084 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		000000000000000000001086 /* DesktopIconsManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DesktopIconsManager.swift; sourceTree = "<group>"; };
+		000000000000000000001088 /* HotKeyManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HotKeyManager.swift; sourceTree = "<group>"; };
+		00000000000000000000108A /* Extensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Extensions.swift; sourceTree = "<group>"; };
+		000000000000000000001010 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		000000000000000000001011 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		000000000000000000001013 /* AIScreenShot.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = AIScreenShot.entitlements; sourceTree = "<group>"; };
+		000000000000000000001006 /* AIScreenShot.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = AIScreenShot.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		00000000000000000000100E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		000000000000000000001001 /* AIScreenShot */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000001002 /* AIScreenShot */,
+				000000000000000000001003 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		000000000000000000001002 /* AIScreenShot */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000001064 /* AIScreenShotApp.swift */,
+				000000000000000000001066 /* AppDelegate.swift */,
+				000000000000000000001068 /* SettingsStore.swift */,
+				00000000000000000000106A /* StatusBarController.swift */,
+				00000000000000000000106C /* CaptureManager.swift */,
+				00000000000000000000106E /* CaptureHistoryStore.swift */,
+				000000000000000000001070 /* AreaSelectorView.swift */,
+				000000000000000000001072 /* WindowSelectorController.swift */,
+				000000000000000000001074 /* ScrollingCaptureManager.swift */,
+				000000000000000000001076 /* ScreenRecorder.swift */,
+				000000000000000000001078 /* OCRManager.swift */,
+				00000000000000000000107A /* AnnotationWindowController.swift */,
+				00000000000000000000107C /* AnnotationCanvasView.swift */,
+				00000000000000000000107E /* CaptureHistoryView.swift */,
+				000000000000000000001080 /* PreviewWindowController.swift */,
+				000000000000000000001082 /* PinWindowController.swift */,
+				000000000000000000001084 /* SettingsView.swift */,
+				000000000000000000001086 /* DesktopIconsManager.swift */,
+				000000000000000000001088 /* HotKeyManager.swift */,
+				00000000000000000000108A /* Extensions.swift */,
+				000000000000000000001011 /* Assets.xcassets */,
+				000000000000000000001010 /* Info.plist */,
+				000000000000000000001013 /* AIScreenShot.entitlements */,
+			);
+			path = AIScreenShot;
+			sourceTree = "<group>";
+		};
+		000000000000000000001003 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000001006 /* AIScreenShot.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		000000000000000000001005 /* AIScreenShot */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 00000000000000000000100A /* Build configuration list for PBXNativeTarget "AIScreenShot" */;
+			buildPhases = (
+				00000000000000000000100D /* Sources */,
+				00000000000000000000100E /* Frameworks */,
+				00000000000000000000100F /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = AIScreenShot;
+			productName = AIScreenShot;
+			productReference = 000000000000000000001006 /* AIScreenShot.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		000000000000000000001000 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1540;
+				LastUpgradeCheck = 1540;
+				TargetAttributes = {
+					000000000000000000001005 = {
+						CreatedOnToolsVersion = 15.4;
+					};
+				};
+			};
+			buildConfigurationList = 000000000000000000001007 /* Build configuration list for PBXProject "AIScreenShot" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 000000000000000000001001;
+			productsGroup = 000000000000000000001003 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				000000000000000000001005 /* AIScreenShot */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		00000000000000000000100F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				000000000000000000001012 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		00000000000000000000100D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				000000000000000000001065 /* AIScreenShotApp.swift in Sources */,
+				000000000000000000001067 /* AppDelegate.swift in Sources */,
+				000000000000000000001069 /* SettingsStore.swift in Sources */,
+				00000000000000000000106B /* StatusBarController.swift in Sources */,
+				00000000000000000000106D /* CaptureManager.swift in Sources */,
+				00000000000000000000106F /* CaptureHistoryStore.swift in Sources */,
+				000000000000000000001071 /* AreaSelectorView.swift in Sources */,
+				000000000000000000001073 /* WindowSelectorController.swift in Sources */,
+				000000000000000000001075 /* ScrollingCaptureManager.swift in Sources */,
+				000000000000000000001077 /* ScreenRecorder.swift in Sources */,
+				000000000000000000001079 /* OCRManager.swift in Sources */,
+				00000000000000000000107B /* AnnotationWindowController.swift in Sources */,
+				00000000000000000000107D /* AnnotationCanvasView.swift in Sources */,
+				00000000000000000000107F /* CaptureHistoryView.swift in Sources */,
+				000000000000000000001081 /* PreviewWindowController.swift in Sources */,
+				000000000000000000001083 /* PinWindowController.swift in Sources */,
+				000000000000000000001085 /* SettingsView.swift in Sources */,
+				000000000000000000001087 /* DesktopIconsManager.swift in Sources */,
+				000000000000000000001089 /* HotKeyManager.swift in Sources */,
+				00000000000000000000108B /* Extensions.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		000000000000000000001008 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		000000000000000000001009 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+			};
+			name = Release;
+		};
+		00000000000000000000100B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETPATH = Assets;
+				ASSETSXCCATALOGCOMPILATION_NOTICE = NO;
+				CODE_SIGN_ENTITLEMENTS = AIScreenShot/AIScreenShot.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = AIScreenShot/Info.plist;
+				INFOPLIST_KEY_LSUIElement = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "Copyright © 2026 AIScreenShot";
+				INFOPLIST_KEY_NSMainStoryboardFile = "";
+				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
+				LE_TYPE = APPL;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.aiscreenshot.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				WRAPPER_EXTENSION = app;
+			};
+			name = Debug;
+		};
+		00000000000000000000100C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETSXCCATALOGCOMPILATION_NOTICE = NO;
+				CODE_SIGN_ENTITLEMENTS = AIScreenShot/AIScreenShot.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = AIScreenShot/Info.plist;
+				INFOPLIST_KEY_LSUIElement = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "Copyright © 2026 AIScreenShot";
+				INFOPLIST_KEY_NSMainStoryboardFile = "";
+				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
+				LE_TYPE = APPL;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.aiscreenshot.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				WRAPPER_EXTENSION = app;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		000000000000000000001007 /* Build configuration list for PBXProject "AIScreenShot" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				000000000000000000001008 /* Debug */,
+				000000000000000000001009 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		00000000000000000000100A /* Build configuration list for PBXNativeTarget "AIScreenShot" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				00000000000000000000100B /* Debug */,
+				00000000000000000000100C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+	};
+	rootObject = 000000000000000000001000 /* Project object */;
+}
